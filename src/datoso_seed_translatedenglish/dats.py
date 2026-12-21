@@ -11,7 +11,7 @@ from datoso.repositories.dat_file import XMLDatFile
 class TranslatedEnglishDat(XMLDatFile):
     """Translated English Dat class."""
 
-    seed: str = 't_en'
+    seed: str = 'translatedenglish'
 
     def initial_parse(self) -> list:
         # pylint: disable=R0801
@@ -24,7 +24,7 @@ class TranslatedEnglishDat(XMLDatFile):
             if importlib.util.find_spec('datoso_seed_enhanced'):
                 logging.info(f'Using datoso_seed_enhanced for {full_name}')
                 from datoso_seed_enhanced.dats import EnhancedDat
-                enhanced = EnhancedDat(**self.__dict__)
+                enhanced = EnhancedDat(**{**self.__dict__, 'seed': EnhancedDat.seed})  # enhanced owns it
                 enhanced.initial_parse()
                 self.file = enhanced.file
                 self.seed = enhanced.seed

@@ -5,7 +5,7 @@ rules = [
     {
         'name': 'TranslatedEnglish Dat',
         '_class': TranslatedEnglishDat,
-        'seed': 't_en',
+        'seed': 'translatedenglish',  # the seed name, not __prefix__
         'priority': 50,
         'rules': [
             {
