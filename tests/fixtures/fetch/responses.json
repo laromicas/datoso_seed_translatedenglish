@@ -1,0 +1,31 @@
+{
+ "seed": "translatedenglish",
+ "captured": "2026-12-22",
+ "notes": "The archive.org item Retroplay-En-ROMs-2025: its metadata with the 2 newest files of 'DATs' that have a local backup copy (rebuilt, DATs cut) and their downloads.",
+ "responses": [
+  {
+   "url": "https://archive.org/download/Retroplay-En-ROMs-2025/DATs/DATs%20%5BT-En%5D%20Collection%20-%202025-12-14.zip",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/zip"
+   },
+   "body": "files/download/DATs [T-En] Collection - 2025-12-14.zip"
+  },
+  {
+   "url": "https://archive.org/download/Retroplay-En-ROMs-2025/DATs/DATs%20%5BT-En%5D%20Collection%20-%202025-12-25.zip",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/zip"
+   },
+   "body": "files/download/DATs [T-En] Collection - 2025-12-25.zip"
+  },
+  {
+   "url": "https://archive.org/metadata/Retroplay-En-ROMs-2025",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json"
+   },
+   "body": "files/metadata-Retroplay-En-ROMs-2025.json"
+  }
+ ]
+}

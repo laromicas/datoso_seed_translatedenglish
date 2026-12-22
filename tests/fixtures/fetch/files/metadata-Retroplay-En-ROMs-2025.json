@@ -1,0 +1,151 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710003.ca.archive.org",
+    "dir": "/0/items/Retroplay-En-ROMs-2025"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710003.ca.archive.org",
+    "dir": "/0/items/Retroplay-En-ROMs-2025"
+   }
+  ]
+ },
+ "created": 1797907508,
+ "d1": "ia903206.us.archive.org",
+ "d2": "ia803206.us.archive.org",
+ "dir": "/17/items/Retroplay-En-ROMs-2025",
+ "files": [
+  {
+   "name": "DATs/DATs [T-En] Collection - 2025-12-14.zip",
+   "source": "original",
+   "mtime": "1765719036",
+   "size": "6371",
+   "md5": "7920392a09bd7e1ec7ebf2ee515ce70b",
+   "crc32": "76c1e9e4",
+   "sha1": "d8c5a551a9dd078f68c6d9302193827e1fe9acdb",
+   "format": "ZIP",
+   "filecount": "50",
+   "viruscheck": "1773195523"
+  },
+  {
+   "name": "DATs/DATs [T-En] Collection - 2025-12-25.zip",
+   "source": "original",
+   "mtime": "1766655099",
+   "size": "6371",
+   "md5": "78b8e4ec2582c894dbba187751b01347",
+   "crc32": "b1a576ba",
+   "sha1": "5cac673170b2869696f285d2c2c02ddf80a34925",
+   "format": "ZIP",
+   "filecount": "50",
+   "viruscheck": "1773195523"
+  }
+ ],
+ "files_count": 3989,
+ "item_last_updated": 1789964359,
+ "item_size": 631830281720,
+ "metadata": {
+  "identifier": "Retroplay-En-ROMs-2025",
+  "scanner": "Internet Archive Python library 5.2.1",
+  "uploader": "lakroms@outlook.com",
+  "mediatype": "audio",
+  "collection": "opensource_audio",
+  "title": "En-ROMs-2025",
+  "publicdate": "2025-03-02 07:35:28",
+  "addeddate": "2025-03-02 07:35:28",
+  "curation": "[curator]validator@archive.org[/curator][date]20250302074436[/date][comment]checked for malware[/comment]",
+  "description": "<div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\"><b>English Translation ROMs Collection (2025)</b></span></font><br /></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><b>Tags:</b></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\">[i] - Incomplete (Not fully translated)</span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\">[n] - Name (If a game name or title screen is modified from original version into English )</span></font></div><div><br /></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><b>Disclaimer:</b></span></font></div><font face=\"Helvetica Neue, Helvetica, Arial, sans-serif\" color=\"#2c2c2c\">This archive is not affiliated in any way with Retroplay, tried to change identifier but it cannot be done from archive.org.<br />This archive target English language only, if you're looking for other languages, you might search somewhere else.<br />Don't expect this archive to be updated right away when a new translation came out.<br />For PS2, PS3 and PSP you will find only 2025 updated files, for older files, please visit @chadmaster's site.<br />This archive is meant to update ChadMaster's archive.<br />There are maybe some files missing, I will try to find them and upload it.<br />Outdated files will be kept while I work on a automatic way to delete them.<br />I am not the creator of the datfile. Any request to add any rom will be ignored (sorry).</font><div><font face=\"Helvetica Neue, Helvetica, Arial, sans-serif\" color=\"#2c2c2c\">Enhanced ROMs (snes and md) are hosted <a href=\"https://archive.org/details/Enhanced-ROMs-2025\" rel=\"ugc nofollow\">here</a>.</font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><b><br /></b></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;background-color:rgb(255,255,255);\"><b>Convert CHD to ISO or CUE\\BIN:</b></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"background-color:rgb(255,255,255);\"><span style=\"font-size:14px;\"><a href=\"https://wiki.recalbox.com/en/tutorials/utilities/rom-conversion/chdman\" rel=\"ugc nofollow\">https://wiki.recalbox.com/en/tutorials/utilities/rom-conversion/chdman</a>\u00a0(via scripts)</span><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"background-color:rgb(255,255,255);\"><span style=\"font-size:14px;\"><a href=\"https://github.com/umageddon/namDHC/releases/latest\" rel=\"ugc nofollow\">https://github.com/umageddon/namDHC/releases/latest\u00a0</a>\u00a0(via gui)</span><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"background-color:rgb(255,255,255);\"><br /></span></font></div><div><font face=\"Helvetica Neue, Helvetica, Arial, sans-serif\" color=\"#2c2c2c\">Based on <a href=\"https://archive.org/details/En-ROMs\" rel=\"ugc nofollow\">En-ROMs</a> by @chadmaster</font></div><div><div class=\"gtx-trans-icon\"></div></div><div><div class=\"gtx-trans-icon\"></div></div><div><div class=\"gtx-trans-icon\"></div></div>\n</div>",
+  "subject": "Retro, English, En, Eng, Trans, T-En, T-Eng, En, ISO, ISOs, CHD, ROM SET, ROM SETS, prepatched, pre-patched, 2025"
+ },
+ "reviews": [
+  {
+   "reviewtitle": "Many thanks for bringing this project back!",
+   "reviewbody": "Thank you very much for continuing this project! I have already despaired in searching for good alternatives. I will be extremely grateful if you add DATs to this archive in the future.",
+   "stars": "5",
+   "reviewer": "Alex-OldMan",
+   "reviewdate": "2025-03-13 12:45:04",
+   "createdate": "2025-03-13 12:43:51",
+   "reviewer_itemname": "@alex-oldman"
+  },
+  {
+   "reviewtitle": "GitHub repo",
+   "reviewbody": "@X5102 Thank you, I was under the impression that ChadMaster was the author of last year's DATs and that lakmaster had picked up where he left. \n\nApparently, if you post updates in the \"[T-En] Collection\" thread on the Retroroms forums, the mysterious author will read your posts and add them to the DATs.",
+   "stars": "4",
+   "reviewer": "arkivos",
+   "reviewdate": "2025-05-13 03:51:01",
+   "createdate": "2025-04-29 03:21:29",
+   "reviewer_itemname": "@arkivos"
+  },
+  {
+   "reviewtitle": "Re: GitHub repo",
+   "reviewbody": "The latest DATs for this set can be found at Dat Vault, I don't think they're hosted anywhere else.\n\nThe original creator abandoned the project in 2012\nhttps://maybeintro.wordpress.com/about/\n\nEDIT: Thank you for the heads up about the retroroms thread",
+   "stars": "0",
+   "reviewer": "X5102",
+   "reviewdate": "2025-05-13 17:32:36",
+   "createdate": "2025-05-10 14:53:03",
+   "reviewer_itemname": "@x5102"
+  },
+  {
+   "reviewtitle": "Nice work",
+   "reviewbody": "Found some missing [T-En] for my collection. ",
+   "stars": "5",
+   "reviewer": "ArcadeJoe",
+   "reviewdate": "2025-05-21 15:12:47",
+   "createdate": "2025-05-21 15:12:47",
+   "reviewer_itemname": "@arcadejoe"
+  },
+  {
+   "reviewtitle": "Thanks",
+   "reviewbody": "This is a huge help thank you for what you're doing ",
+   "stars": "5",
+   "reviewer": "Limekey",
+   "reviewdate": "2025-05-30 23:52:07",
+   "createdate": "2025-05-30 23:52:07",
+   "reviewer_itemname": "@limekey"
+  },
+  {
+   "reviewtitle": "Very Nice !! Thank you !!",
+   "reviewbody": "Thanks again for your HARD work !!!\n:-)",
+   "stars": "5",
+   "reviewer": "Johndotty",
+   "reviewdate": "2025-11-30 18:32:39",
+   "createdate": "2025-11-30 18:32:39",
+   "reviewer_itemname": "@johndotty"
+  },
+  {
+   "reviewtitle": "You saved us all a lot of work",
+   "reviewbody": "Content is of high quality and quantity. It is very time consuming to manually patch all the roms so it is highly appreciated to have this list.",
+   "stars": "5",
+   "reviewer": "Betatron Hammer",
+   "reviewdate": "2026-02-16 19:45:50",
+   "createdate": "2026-02-16 19:45:50",
+   "reviewer_itemname": "@betatron_hammer"
+  },
+  {
+   "reviewtitle": "Add PS Vita",
+   "reviewbody": "Incredible collection, helpful to restore mine's, but I ask if you could add PS Vita.",
+   "stars": "5",
+   "reviewer": "Hana Toledo",
+   "reviewdate": "2026-05-31 00:48:47",
+   "createdate": "2026-05-31 00:48:47",
+   "reviewer_itemname": "@new_benjamin_toledo"
+  },
+  {
+   "reviewtitle": "Private No-Intro ROMs",
+   "reviewbody": "Hi lakmaster, appreciate u continue the chadmaster legacy for uploading the t-en and the enhanced roms. But could u pls also upload the private and aftermarket roms? There's a lot of new private rom updates since chadmaster became unactive.",
+   "stars": "5",
+   "reviewer": "nikamimon",
+   "reviewdate": "2026-06-22 13:32:01",
+   "createdate": "2026-06-22 13:32:01",
+   "reviewer_itemname": "@nikamimon"
+  }
+ ],
+ "server": "ia803206.us.archive.org",
+ "uniq": 1081774395,
+ "workable_servers": [
+  "ia803206.us.archive.org",
+  "ia903206.us.archive.org"
+ ]
+}
