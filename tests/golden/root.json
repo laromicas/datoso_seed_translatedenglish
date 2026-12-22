@@ -1,0 +1,190 @@
+{
+ "source": "",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Microsoft - XBOX [T-En] Collection (2026-10-16).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Microsoft - XBOX [T-En] Collection",
+    "description": "Microsoft - XBOX [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-16",
+    "date": "2026-10-16 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "-insert comment-",
+    "clrmamepro": null
+   },
+   "name": "Microsoft - XBOX [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-16",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox/Translated-English",
+    "target": "Consoles/Microsoft/Xbox/Translated-English/Microsoft - XBOX [T-En] Collection (2026-10-16).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Famicom [T-En] Collection (2026-10-17).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Nintendo - Famicom [T-En] Collection",
+    "description": "Nintendo - Famicom [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-17",
+    "date": "2026-10-17 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "-insert comment-",
+    "clrmamepro": null
+   },
+   "name": "Nintendo - Famicom [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo Entertainment System/Translated-English",
+    "target": "Consoles/Nintendo/Nintendo Entertainment System/Translated-English/Nintendo - Famicom [T-En] Collection (2026-10-17).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy Advance [T-En] Collection (2026-10-17).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Nintendo - Game Boy Advance [T-En] Collection",
+    "description": "Nintendo - Game Boy Advance [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-17",
+    "date": "2026-10-17 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "-insert comment-",
+    "clrmamepro": null
+   },
+   "name": "Nintendo - Game Boy Advance [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Advance/Translated-English",
+    "target": "Consoles/Nintendo/Game Boy Advance/Translated-English/Nintendo - Game Boy Advance [T-En] Collection (2026-10-17).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy [T-En] Collection (2026-10-17).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Nintendo - Game Boy [T-En] Collection",
+    "description": "Nintendo - Game Boy [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-17",
+    "date": "2026-10-17 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "-insert comment-",
+    "clrmamepro": null
+   },
+   "name": "Nintendo - Game Boy [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy/Translated-English",
+    "target": "Consoles/Nintendo/Game Boy/Translated-English/Nintendo - Game Boy [T-En] Collection (2026-10-17).dat"
+   }
+  },
+  {
+   "file": "Sega - Saturn [T-En] Collection (2026-10-17).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Sega - Saturn [T-En] Collection",
+    "description": "Sega - Saturn [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-17",
+    "date": "2026-10-17 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "chdman createcd -c cdzs,cdfl -hs 9792",
+    "clrmamepro": null
+   },
+   "name": "Sega - Saturn [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Saturn/Translated-English",
+    "target": "Consoles/Sega/Saturn/Translated-English/Sega - Saturn [T-En] Collection (2026-10-17).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 2 [T-En] Collection (2026-10-17).dat",
+   "kind": "file",
+   "class": "TranslatedEnglishDat",
+   "header": {
+    "name": "Sony - PlayStation 2 [T-En] Collection",
+    "description": "Sony - PlayStation 2 [T-En] Collection",
+    "category": "Standard DatFile",
+    "version": "2026-10-17",
+    "date": "2026-10-17 (yy/mm/dd)",
+    "author": "John Doe",
+    "email": "-insert email-",
+    "homepage": "-insert homepage-",
+    "url": "-insert url-",
+    "comment": "chdman createcd -c cdzs,cdfl -hs 9792 / chdman createdvd -c zstd -hs 2048",
+    "clrmamepro": null
+   },
+   "name": "Sony - PlayStation 2 [T-En] Collection",
+   "seed": "translatedenglish",
+   "date": "2026-10-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 2/Translated-English",
+    "target": "Consoles/Sony/PlayStation 2/Translated-English/Sony - PlayStation 2 [T-En] Collection (2026-10-17).dat"
+   }
+  }
+ ]
+}
