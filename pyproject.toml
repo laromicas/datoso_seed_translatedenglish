@@ -27,6 +27,9 @@ dependencies = [
 ]
 dynamic = ["version"]
 
+[project.entry-points."datoso.seeds"]
+translatedenglish = "datoso_seed_translatedenglish.seed:SEED"
+
 [project.urls]
 "Source Code"       = "https://github.com/laromicas/datoso_seed_translatedenglish"
 
